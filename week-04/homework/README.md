@@ -1,42 +1,94 @@
-# Week 04 – Homework 04: University Database
+# Homework 04 - University Database
 
-**Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+## Student Information
 
-## Task
+- Full Name: Le Thu Phuong
+- Student ID: 23070512
+- Course: INS3064 - Multimedia Design and Web Development
+- Week: 04
 
-Design and create a university database with related tables and appropriate keys.
+## Overview
+
+This assignment creates a relational database for a University Course Registration System using MySQL. The SQL script recreates the database, defines six related tables, applies integrity constraints, and inserts fictional sample data.
 
 ## Files
 
-- TODO: List the actual source files and briefly describe their purpose.
+| File | Description |
+|---|---|
+| `university_db.sql` | Complete database schema and sample data |
+| `README.md` | Assignment documentation |
+
+## Database Structure
+
+| Table | Purpose | Sample records |
+|---|---|---:|
+| departments | Academic departments | 6 |
+| instructors | Instructors and their departments | 7 |
+| students | Student information and majors | 10 |
+| courses | Courses, credits, departments and instructors | 10 |
+| semesters | Academic periods | 5 |
+| enrollments | Student-course-semester registrations and optional grades | 24 |
+| **Total** | | **62** |
+
+## Relationships and Constraints
+
+- A department has many instructors, students and courses.
+- An instructor teaches many courses in this simplified model.
+- Students and courses have a many-to-many relationship through enrollments.
+- A semester has many enrollments.
+- Every table has an AUTO_INCREMENT primary key.
+- Foreign keys specify ON DELETE and ON UPDATE actions.
+- A composite UNIQUE constraint prevents duplicate registrations in the same semester.
+- CHECK constraints enforce valid grades, GPA, course credits and semester dates.
+- Nullable grades represent courses that have not yet been graded.
+- Student GPA is an illustrative cumulative academic-record snapshot, independent of the limited enrollment sample.
 
 ## How to Run
 
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start MySQL in XAMPP. Open phpMyAdmin, import the schema SQL file and inspect the resulting tables.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
+1. Start Apache and MySQL in the XAMPP Control Panel.
+2. Open `http://localhost/phpmyadmin/` in a web browser.
+3. Select the server-level Import tab (do not select an existing database).
+4. Choose `university_db.sql` and click Import or Go.
+5. Expand `university_db` in the left sidebar and inspect the six tables.
 
-## What I Built
-
-TODO: Describe the features actually implemented for this assignment.
+**Warning:** The script uses `DROP DATABASE IF EXISTS university_db`. Running it again deletes existing data in that database and recreates the sample dataset. Back up any work before re-running it.
 
 ## Testing
 
-Check tables, relationships, constraints and any sample data required by the brief.
+Run the following query in the SQL tab after import:
 
-TODO: Record the actual test results and any remaining limitations.
+```sql
+SELECT 'departments' AS table_name, COUNT(*) AS row_count FROM departments
+UNION ALL SELECT 'instructors', COUNT(*) FROM instructors
+UNION ALL SELECT 'students', COUNT(*) FROM students
+UNION ALL SELECT 'courses', COUNT(*) FROM courses
+UNION ALL SELECT 'semesters', COUNT(*) FROM semesters
+UNION ALL SELECT 'enrollments', COUNT(*) FROM enrollments;
+```
 
-## What I Learned
+Expected counts: 6, 7, 10, 10, 5 and 24, respectively.
 
-TODO: Describe the concepts practiced and what was learned from the implementation.
+- [ ] Import the SQL script successfully.
+- [ ] Verify all six tables and their row counts.
+- [ ] Inspect primary keys, foreign keys and constraints.
+- [ ] Verify that duplicate enrollment combinations are rejected.
+- [ ] Verify that a grade above 4.00 is rejected.
+- [ ] Re-run the script on a disposable copy to verify repeatability.
 
-## Problems and How I Solved Them
+## Learning Objectives
 
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+- Design a relational database with one-to-many and many-to-many relationships.
+- Use CREATE DATABASE, CREATE TABLE and INSERT INTO statements.
+- Apply appropriate data types and integrity constraints.
+- Use a junction table to model course registration.
+- Prepare a realistic dataset for SQL queries in Homework 05.
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
+Pending.
+
+## Assignment Reference
+
+https://hieutachi.github.io/VNU_IS_Ebook_INS3064/homework/session-04/homework.html
 
 [Back to Week 04](../README.md)
