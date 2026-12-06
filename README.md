@@ -1,59 +1,69 @@
-# 23070512_INS306404_L-Thu-Ph-ng
-## Homework 06 - Online Bookstore Database
 
-### Submitted Files
-- bookstore_db.sql
-- bookstore_erd.md
+# INS3064 - Le Thu Phuong (23070512)
 
-### Video Demonstration
-Video Link: [https://youtu.be/w0d1paGMrjc]
+## Student Information
 
-# INS3064 - Homework 07
+- Full Name: Le Thu Phuong
+- Student ID: 23070512
+- Class: INS306404 (verify class code)
+- Course: Multimedia Design and Web Development
+- GitHub: https://github.com/lthuphuong20424-afk/INS3064-23070512
+- YouTube Playlist: Pending
+- Previous Repository Name: 23070512_INS306404_Le-Thu-Phuong
 
-## Advanced SQL Queries - Online Bookstore
+## Course Overview
 
-**Student Name:** Lê Thu Phương
-**Student ID:** 23070512
+This repository contains my in-class exercises,
+homework assignments, and project work for INS3064.
 
-## Description
-This homework contains 10 advanced SQL queries
-based on the Online Bookstore database from
-Homework 06.
+## Submissions
 
-## Requirements
-- MySQL 8.0+
-- phpMyAdmin
-- Homework 06 database
+| Week | Assignment | Code | Video |
+|---|---|---|---|
+| 01 | Exercise 01 | Pending | Pending |
+| 01 | Homework 01 - Portfolio | Pending | Pending |
+| 02 | Exercise 02 | Pending | Pending |
+| 02 | Homework 02 - Grade Calculator | Pending | Pending |
+| 03 | Exercise 03 | Pending | Pending |
+| 03 | Homework 03 - Registration and Survey | Pending | Pending |
+| 04 | Exercise 04 | Pending | Pending |
+| 04 | Homework 04 - University Database | Pending | Pending |
+| 05 | Exercise 05 | Pending | Pending |
+| 05 | Homework 05 - SQL Queries | [Code](week-05/homework) | Pending |
+| 06 | Exercise 06 | Pending | Pending |
+| 06 | Homework 06 - Bookstore Database | [Code](week-06/homework) | [Video](https://youtu.be/w0d1paGMrjc) |
+| 07 | Exercise 07 | Pending | Pending |
+| 07 | Homework 07 - Advanced SQL | [Code](week-07/homework) | [Video](https://youtu.be/D6NrGlam79U) |
+| 08 | Midterm Exam | Not applicable | Not applicable |
+| 09 | Exercise 09 | Pending | Pending |
+| 09 | Homework 09 - Robust Calculator | Pending | Pending |
+| 10 | Exercise 10 | Pending | Pending |
+| 10 | Homework 10 - Contact Manager | Pending | Pending |
+| 11 | Exercise 11 | Pending | Pending |
+| 11 | Homework 11 - MVC Contact Manager | Pending | Pending |
+| 12 | Exercise 12 | Pending | Pending |
+| 12 | Homework 12 - Product Management | Pending | Pending |
+| 13 | Exercise 13 | Pending | Pending |
+| 13 | Homework 13 - Authentication | Pending | Pending |
+| 14 | Exercise 14 | Pending | Pending |
+| 14 | Homework 14 - Security Hardening | Pending | Pending |
+| 15 | Exercise 15 | Pending | Pending |
+| 15 | Homework 15 - AJAX Product App | Pending | Pending |
 
-## Files
-- bookstore_queries.sql: 10 advanced SQL queries
-- bookstore_db.sql: Homework 06 database setup
+## Technologies
 
-## How to Run
-1. Start MySQL using XAMPP.
-2. Open phpMyAdmin.
-3. Import bookstore_db.sql if needed.
-4. Select the bookstore_db database.
-5. Run bookstore_queries.sql in the SQL tab.
+- PHP
+- MySQL
+- HTML and CSS
+- JavaScript and jQuery
+- XAMPP
+- Git and GitHub
+- OBS Studio
 
-## Demo Video
-[Homework 07 demo](https://youtu.be/D6NrGlam79U
+## Course Project
 
+Campus Club Hub - Pending
 
+## Lecturer
 
-
-## Homework 09 – Robust Calculator
-
-**Course:** INS3064 – Web Development
-
-**Topic:** PHP Error Handling and Debugging
-
-**Source Code:** [calculator.php](homework09/calculator.php)
-
-**Video Demonstration:** [Watch on YouTube](https://youtu.be/JOaZArbw26M)
-
-**Features:**
-- Custom exceptions and try-catch
-- Error logging
-- Session-based calculation history
-- Responsive calculator interface
+MSc. Ta Chi Hieu
