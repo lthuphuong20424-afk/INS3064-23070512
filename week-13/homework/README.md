@@ -1,42 +1,19 @@
-# Week 13 – Homework 13: Authentication
+# Week 13 — Homework: Authentication
 
-**Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+**Student:** Le Thu Phuong | **Student ID:** 23070512 | **Course:** INS3064
 
-## Task
+Homework 13 extends the Forma Product Management System from Homework 12 with registration, login, sessions, remember-me cookies, protected routes, profile/email editing and password changes. All authenticated users retain the original product and category management features.
 
-Implement registration, login, logout and session-based access control as required.
+## Setup
 
-## Files
+1. Start Apache and MySQL in XAMPP.
+2. Import `product_app/sql/schema.sql` in phpMyAdmin.
+3. Check `product_app/config/database.php`.
+4. Open http://localhost/INS3064-23070512/week-13/homework/product_app/public/index.php
+5. Register an account and sign in.
 
-- TODO: List the actual source files and briefly describe their purpose.
-
-## How to Run
-
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start Apache and MySQL. Import the user schema, configure local credentials and open the application entry page.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
-
-## What I Built
-
-TODO: Describe the features actually implemented for this assignment.
-
-## Testing
-
-Check valid and invalid login, logout and access to protected pages.
-
-TODO: Record the actual test results and any remaining limitations.
-
-## What I Learned
-
-TODO: Describe the concepts practiced and what was learned from the implementation.
-
-## Problems and How I Solved Them
-
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+See [project README](product_app/README.md) for architecture, security details and testing instructions.
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
-
-[Back to Week 13](../README.md)
+Pending — add the Homework 13 demo URL before submission.
