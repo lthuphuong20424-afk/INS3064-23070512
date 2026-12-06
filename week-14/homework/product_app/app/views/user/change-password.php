@@ -1,0 +1,5 @@
+<a class="back" href="<?=e(url('/profile'))?>">← Back to account</a><section class="hero"><div><div class="eyebrow">ACCOUNT / SECURITY</div><h1>Change password<span>.</span></h1><p>Use a strong password with at least eight characters.</p></div></section><section class="panel form-panel narrow"><form method="post" action="<?=e(url('/change-password'))?>"><?php csrf_field(); ?>
+<label>Current password<input type="password" name="current_password" autocomplete="current-password" required><?php field_error($errors,'current_password'); ?></label>
+<label>New password<input type="password" name="new_password" autocomplete="new-password" minlength="8" required><?php field_error($errors,'new_password'); ?></label>
+<label>Confirm new password<input type="password" name="password_confirmation" autocomplete="new-password" required><?php field_error($errors,'password_confirmation'); ?></label>
+<p class="tiny muted">Changing your password revokes the remembered login token.</p><div class="form-actions"><a class="button subtle" href="<?=e(url('/profile'))?>">Cancel</a><button class="button primary">Update password</button></div></form></section>

@@ -1,42 +1,20 @@
-# Week 14 – Homework 14: Security Audit and Hardening
+# Week 14 — Homework: Security Audit & Hardening
 
-**Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+**Student:** Le Thu Phuong | **Student ID:** 23070512 | **Course:** INS3064
 
-## Task
+Homework 14 hardens Forma from Homework 13 with CSRF enforcement, XSS auditing, native PDO prepared statements, security headers, IP-based login rate limiting, session expiry and secure image uploads.
 
-Review and improve application security according to the assignment requirements.
+## Run locally
 
-## Files
+1. Start Apache and MySQL in XAMPP.
+2. Import `product_app/sql/schema.sql` into phpMyAdmin.
+3. Check `product_app/config/database.php` and ensure the upload and rate-limit directories are writable.
+4. Open http://localhost/INS3064-23070512/week-14/homework/product_app/public/index.php
+5. Register a new account, log in and test the controls.
 
-- TODO: List the actual source files and briefly describe their purpose.
-
-## How to Run
-
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start Apache and MySQL. Configure the local test application and use only the local environment for security checks.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
-
-## What I Built
-
-TODO: Describe the features actually implemented for this assignment.
-
-## Testing
-
-Check prepared statements, output escaping and CSRF protection where required; document actual findings.
-
-TODO: Record the actual test results and any remaining limitations.
-
-## What I Learned
-
-TODO: Describe the concepts practiced and what was learned from the implementation.
-
-## Problems and How I Solved Them
-
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+- [Project setup and testing](product_app/README.md)
+- [Security checklist and audit findings](SECURITY_CHECKLIST.md)
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
-
-[Back to Week 14](../README.md)
+Pending — add the Homework 14 demo URL before submission.
