@@ -1,42 +1,22 @@
-# Week 11 – Homework 11: Contact Manager MVC
+# Homework 11 - Contact Manager MVC
 
 **Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+**Course:** INS3064
 
-## Task
+This assignment refactors the Homework 10 Contact Manager into MVC with object-oriented PHP, a Database singleton, a Router and automatic class loading. The original Circle interface and CRUD, search and sorting features are preserved.
 
-Organize the contact management application into model, view and controller components.
-
-## Files
-
-- TODO: List the actual source files and briefly describe their purpose.
+- [Application source and setup instructions](contact_manager/README.md)
+- [Front controller](contact_manager/public/index.php)
+- [Database configuration](contact_manager/config/database.php)
 
 ## How to Run
 
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start Apache and MySQL. Import the required database, configure local credentials and open the documented application entry point.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
+Start Apache and MySQL in XAMPP. Reuse the Homework 10 `contact_manager` database, or import `contact_manager/setup.sql` if it does not exist. Check `contact_manager/config/database.php` and open:
 
-## What I Built
-
-TODO: Describe the features actually implemented for this assignment.
-
-## Testing
-
-Trace a request through the controller, model and view; check CRUD behavior after refactoring.
-
-TODO: Record the actual test results and any remaining limitations.
-
-## What I Learned
-
-TODO: Describe the concepts practiced and what was learned from the implementation.
-
-## Problems and How I Solved Them
-
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+http://localhost/INS3064-23070512/week-11/homework/contact_manager/public/index.php
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
+Pending.
 
 [Back to Week 11](../README.md)
