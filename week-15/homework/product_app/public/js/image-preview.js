@@ -1,0 +1,2 @@
+// Local external script compatible with the Content Security Policy.
+const fileInput=document.getElementById('image-input');let previewUrl;fileInput.addEventListener('change',()=>{const f=fileInput.files[0];if(!f||!['image/jpeg','image/png','image/gif'].includes(f.type)||f.size>2097152)return;if(previewUrl)URL.revokeObjectURL(previewUrl);previewUrl=URL.createObjectURL(f);const img=document.createElement('img');img.src=previewUrl;img.alt='Selected image preview';document.getElementById('image-preview').replaceChildren(img);});

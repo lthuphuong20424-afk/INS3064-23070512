@@ -1,0 +1,10 @@
+Options -Indexes -ExecCGI
+# Serve only generated image names and bundled illustrations; deny everything else.
+Require all denied
+<FilesMatch "^(sample-[0-9]+|[a-f0-9]{32})\.(jpg|png|gif)$">
+    Require all granted
+    SetHandler none
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
