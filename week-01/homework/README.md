@@ -1,42 +1,77 @@
-# Week 01 – Homework 01: Personal Portfolio
 
-**Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+# Homework 01 - Personal Portfolio
 
-## Task
+## Student Information
 
-Create a PHP portfolio that displays personal information and a dynamic date/time.
+- Full Name: Le Thu Phuong
+- Student ID: 23070512
+- Course: INS3064
+- Week: 01
+
+## Assignment Overview
+
+This assignment introduces basic PHP programming
+through the development of a personal portfolio page
+using PHP, HTML5, and embedded CSS.
+
+## Features
+
+- Personal information and biography
+- Profile photo placeholder
+- Education history
+- Technical skills and proficiency levels
+- Hobbies and interests
+- Dynamic last updated timestamp
+- Responsive card-based layout
+
+## Technologies
+
+- PHP
+- HTML5
+- CSS3
+- XAMPP
+- Visual Studio Code
 
 ## Files
 
-- `portfolio.php` — expected PHP portfolio file (confirm it exists).
+| File | Description |
+|---|---|
+| portfolio.php | Complete personal portfolio page |
+| README.md | Assignment documentation |
 
 ## How to Run
 
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start Apache in XAMPP. Open the assignment PHP file through localhost. For the homework, the expected entry file is `portfolio.php`.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
+1. Install XAMPP.
+2. Place the repository in the htdocs directory.
+3. Start Apache.
+4. Open the following URL in a web browser:
 
-## What I Built
-
-TODO: Describe the features actually implemented for this assignment.
-
-## Testing
-
-Check the personal details, page layout, and dynamic timestamp.
-
-TODO: Record the actual test results and any remaining limitations.
+http://localhost/INS3064-23070512/week-01/homework/portfolio.php
 
 ## What I Learned
 
-TODO: Describe the concepts practiced and what was learned from the implementation.
+- Declaring and using PHP variables.
+- Embedding PHP inside HTML.
+- Displaying data using echo.
+- Using string concatenation and interpolation.
+- Generating dynamic timestamps using date().
+- Styling a web page using embedded CSS.
+
+## Testing
+
+- Personal information display
+- Education and technical skills display
+- Dynamic timestamp
+- Responsive layout
+- Localhost execution
 
 ## Problems and How I Solved Them
 
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+TODO: Describe any actual issues encountered
+and how they were resolved.
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
+TODO: Add the YouTube demo video URL.
 
 [Back to Week 01](../README.md)
