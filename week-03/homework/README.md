@@ -1,42 +1,133 @@
-# Week 03 – Homework 03: Registration and Survey
 
-**Student:** Le Thu Phuong (23070512)  
-**Course:** INS3064 – Multimedia Design and Web Development
+# Homework 03 - Registration and Survey
 
-## Task
+## Student Information
 
-Build registration and survey forms, process submitted values, and validate the required inputs.
+- Full Name: Le Thu Phuong
+- Student ID: 23070512
+- Course: INS3064 - Multimedia Design and Web Development
+- Week: 03
+- Application: Campus Connect
+
+## Overview
+
+Campus Connect is a multi-page registration and survey
+application developed using PHP, HTML5, and CSS3.
+
+The application demonstrates form processing, server-side
+validation, session management, page redirection, and
+secure output handling.
+
+## Features
+
+### Registration
+
+- Full name and email address
+- Password and password confirmation
+- Age and gender selection
+- Server-side input validation
+- Inline validation messages
+- Preservation of previously entered values except passwords
+
+### Survey
+
+- Favorite programming language
+- Programming experience level
+- Multiple interest selections
+- Interest validation
+- Session-based data storage
+
+### Summary
+
+- Display registration and survey information
+- Personalized thank-you message
+- Session-based access control
+- Start Over functionality
+- Session destruction and redirection
+
+## Application Flow
+
+Registration → Survey → Summary → Start Over
+
+## Technologies
+
+- PHP
+- HTML5
+- CSS3
+- PHP Sessions
+- XAMPP
+- Visual Studio Code
 
 ## Files
 
-- TODO: List the actual source files and briefly describe their purpose.
+| File | Description |
+|---|---|
+| register.php | Registration form and server-side validation |
+| survey.php | Survey form and session processing |
+| summary.php | Collected information and session reset |
+| style.css | Shared responsive user interface |
+| README.md | Project documentation |
 
 ## How to Run
 
-1. Place the repository under `C:\xampp\htdocs\` or configure an equivalent local web root.
-2. Start Apache and open the form entry page through localhost.
-3. TODO: Record the exact entry file, database name or localhost URL used, where applicable.
+1. Install XAMPP.
+2. Place the repository inside the htdocs directory.
+3. Start Apache in the XAMPP Control Panel.
+4. Open the following URL in a web browser:
 
-## What I Built
+http://localhost/INS3064-23070512/week-03/homework/register.php
 
-TODO: Describe the features actually implemented for this assignment.
+No database configuration is required.
 
-## Testing
+## Validation Rules
 
-Check required fields, invalid submissions and successful form processing.
+- Full name is required.
+- Email must have a valid format.
+- Password must contain at least 6 characters.
+- Password confirmation must match.
+- Age must be between 10 and 100.
+- Gender must be selected.
+- At least one survey interest must be selected.
 
-TODO: Record the actual test results and any remaining limitations.
+## Security
 
-## What I Learned
+- Server-side validation using PHP.
+- Session-based access control.
+- Output escaping using htmlspecialchars().
+- Passwords are not displayed on the summary page.
+- Session data is cleared when starting over.
 
-TODO: Describe the concepts practiced and what was learned from the implementation.
+## Testing Checklist
 
-## Problems and How I Solved Them
+- [ ] Valid registration
+- [ ] Invalid email format
+- [ ] Password length validation
+- [ ] Password confirmation mismatch
+- [ ] Invalid age
+- [ ] Preservation of form values
+- [ ] Survey without selected interests
+- [ ] Session data transfer between pages
+- [ ] Direct access without session data
+- [ ] Summary information display
+- [ ] Start Over functionality
 
-TODO: Describe actual problems and fixes, or state that no issues were encountered if accurate.
+## Learning Objectives
+
+- Process HTML forms using $_POST.
+- Implement server-side form validation.
+- Maintain application state using $_SESSION.
+- Redirect users using header().
+- Escape user input using htmlspecialchars().
+- Build consistent and responsive multi-page interfaces.
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
+Pending.
+
+## Assignment Reference
+
+https://hieutachi.github.io/VNU_IS_Ebook_INS3064/homework/session-03/homework.html
+
+---
 
 [Back to Week 03](../README.md)
