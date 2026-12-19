@@ -69,8 +69,7 @@ The SQL seed data includes books with multiple authors/categories, repeat custom
 
 ## Demo Video
 
-Pending (add the YouTube URL after recording).
-
+[Watch Homework 06 - Online Bookstore Database](https://youtu.be/w0d1paGMrjc)
 ## Assignment Reference
 
 https://hieutachi.github.io/VNU_IS_Ebook_INS3064/homework/session-06/homework.html

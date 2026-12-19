@@ -85,7 +85,7 @@ Expected counts: 6, 7, 10, 10, 5 and 24, respectively.
 
 ## Demo Video
 
-Pending.
+[Watch Homework 04 - University Database](https://youtu.be/2MhxCr5i52M)
 
 ## Assignment Reference
 

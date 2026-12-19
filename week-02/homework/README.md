@@ -34,6 +34,6 @@ What I Learned
 Problems and How I Solved Them
 TODO: Describe the actual issues encountered and how they were resolved.
 Demo Video
-TODO: Add the YouTube demonstration URL.
+## Demo Video
 
-[Back to Week 02](../README.md)
+[Watch Homework 02 - Grade Calculator](https://youtu.be/Z0CwHXBKFQI)

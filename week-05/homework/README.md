@@ -62,10 +62,9 @@ Expected results assume the original Homework 04 dataset. The GPA and enrollment
 - Calculate aggregate values and filter grouped results.
 - Join related tables using foreign keys.
 - Document query purpose and expected results clearly.
-
 ## Demo Video
 
-Pending.
+[Watch Homework 05 - University SQL Queries](https://youtu.be/1zNbXZUjRz4)
 
 ## Assignment Reference
 

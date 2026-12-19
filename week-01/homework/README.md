@@ -70,8 +70,7 @@ http://localhost/INS3064-23070512/week-01/homework/portfolio.php
 TODO: Describe any actual issues encountered
 and how they were resolved.
 
+
 ## Demo Video
 
-TODO: Add the YouTube demo video URL.
-
-[Back to Week 01](../README.md)
+[Watch Homework 01 - Personal Portfolio](https://youtu.be/JT76ZQLOatA)

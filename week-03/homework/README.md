@@ -122,7 +122,7 @@ No database configuration is required.
 
 ## Demo Video
 
-Pending.
+[Watch Homework 03 - Registration and Survey](https://youtu.be/VmkG1zudz0c)
 
 ## Assignment Reference
 
