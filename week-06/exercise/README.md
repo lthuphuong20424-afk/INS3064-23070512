@@ -37,6 +37,4 @@ TODO: Describe actual problems and fixes, or state that no issues were encounter
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
-
-[Back to Week 06](../README.md)
+[Watch Homework 06 - Online Bookstore Database](https://youtu.be/w0d1paGMrjc)

@@ -1,69 +1,40 @@
+# INS3064 — Multimedia Design and Web Development
 
-# INS3064 - Le Thu Phuong (23070512)
+**Le Thu Phuong** · Student ID 23070512 · Class INS306404
 
-## Student Information
+- **Lecturer** — MSc. Ta Chi Hieu
+- **GitHub** — [INS3064-23070512](https://github.com/lthuphuong20424-afk/INS3064-23070512)
+- - **YouTube Playlist:** [INS3064 - 23070512 - Le Thu Phuong](https://www.youtube.com/playlist?list=PLCevkQkEfWvs)
+- **Previous repository name** — `23070512_INS306404_Le-Thu-Phuong`
 
-- Full Name: Le Thu Phuong
-- Student ID: 23070512
-- Class: INS306404 (verify class code)
-- Course: Multimedia Design and Web Development
-- GitHub: https://github.com/lthuphuong20424-afk/INS3064-23070512
-- YouTube Playlist: Pending
-- Previous Repository Name: 23070512_INS306404_Le-Thu-Phuong
-
-## Course Overview
-
-This repository contains my in-class exercises,
-homework assignments, and project work for INS3064.
-
-## Submissions
+## Homework submissions
 
 | Week | Assignment | Code | Video |
 |---|---|---|---|
-| 01 | Exercise 01 | Pending | Pending |
-| 01 | Homework 01 - Portfolio | Pending | Pending |
-| 02 | Exercise 02 | Pending | Pending |
-| 02 | Homework 02 - Grade Calculator | Pending | Pending |
-| 03 | Exercise 03 | Pending | Pending |
-| 03 | Homework 03 - Registration and Survey | Pending | Pending |
-| 04 | Exercise 04 | Pending | Pending |
-| 04 | Homework 04 - University Database | Pending | Pending |
-| 05 | Exercise 05 | Pending | Pending |
-| 05 | Homework 05 - SQL Queries | [Code](week-05/homework) | Pending |
-| 06 | Exercise 06 | Pending | Pending |
-| 06 | Homework 06 - Bookstore Database | [Code](week-06/homework) | [Video](https://youtu.be/w0d1paGMrjc) |
-| 07 | Exercise 07 | Pending | Pending |
-| 07 | Homework 07 - Advanced SQL | [Code](week-07/homework) | [Video](https://youtu.be/D6NrGlam79U) |
-| 08 | Midterm Exam | Not applicable | Not applicable |
-| 09 | Exercise 09 | Pending | Pending |
-| 09 | Homework 09 - Robust Calculator | Pending | Pending |
-| 10 | Exercise 10 | Pending | Pending |
-| 10 | Homework 10 - Contact Manager | Pending | Pending |
-| 11 | Exercise 11 | Pending | Pending |
-| 11 | Homework 11 - MVC Contact Manager | Pending | Pending |
-| 12 | Exercise 12 | Pending | Pending |
-| 12 | Homework 12 - Product Management | Pending | Pending |
-| 13 | Exercise 13 | Pending | Pending |
-| 13 | Homework 13 - Authentication | Pending | Pending |
-| 14 | Exercise 14 | Pending | Pending |
-| 14 | Homework 14 - Security Hardening | Pending | Pending |
-| 15 | Exercise 15 | Pending | Pending |
-| 15 | Homework 15 - AJAX Product App | Pending | Pending |
+| 01 | Personal Portfolio | [Code](week-01/homework/) | [Watch](https://youtu.be/JT76ZQLOatA) |
+| 02 | Grade Calculator | [Code](week-02/homework/) | [Watch](https://youtu.be/Z0CwHXBKFQI) |
+| 03 | Registration and Survey | [Code](week-03/homework/) | [Watch](https://youtu.be/VmkG1zudz0c) |
+| 04 | University Database | [Code](week-04/homework/) | [Watch](https://youtu.be/2MhxCr5i52M) |
+| 05 | University SQL Queries | [Code](week-05/homework/) | [Watch](https://youtu.be/1zNbXZUjRz4) |
+| 06 | Online Bookstore Database | [Code](week-06/homework/) | [Watch](https://youtu.be/w0d1paGMrjc) |
+| 07 | Advanced Bookstore Queries | [Code](week-07/homework/) | [Watch](https://youtu.be/D6NrGlam79U) |
 
-## Technologies
+## Additional demo
 
-- PHP
-- MySQL
-- HTML and CSS
-- JavaScript and jQuery
-- XAMPP
-- Git and GitHub
-- OBS Studio
+| Week | Assignment | Code | Video |
+|---|---|---|---|
+| 09 | Robust Calculator | [Code](week-09/homework/) | [Watch](https://youtu.be/JOaZArbw26M) |
 
-## Course Project
+## Other coursework
 
-Campus Club Hub - Pending
+- [Week 08 — Midterm Exam](week-08/)
+- [Week 10 — Contact Manager](week-10/homework/)
+- [Week 11 — Contact Manager with MVC](week-11/homework/)
+- [Week 12 — Product Management](week-12/homework/)
+- [Week 13 — Authentication](week-13/homework/)
+- [Week 14 — Security Audit and Hardening](week-14/homework/)
+- [Week 15 — jQuery and AJAX](week-15/homework/)
 
-## Lecturer
+## Tools and technologies
 
-MSc. Ta Chi Hieu
+PHP, MySQL, HTML, CSS, JavaScript, jQuery, XAMPP, VS Code, Git, GitHub and OBS Studio.

@@ -28,4 +28,4 @@ Windows, XAMPP, VS Code and a web browser; MySQL/phpMyAdmin where required.
 
 TODO: Add a short summary of actual learning outcomes and unresolved issues.
 
-[Back to course repository](../README.md)
+[Back to course repository](../)

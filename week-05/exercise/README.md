@@ -37,6 +37,4 @@ TODO: Describe actual problems and fixes, or state that no issues were encounter
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
-
-[Back to Week 05](../README.md)
+[Watch Homework 05 - University SQL Queries](https://youtu.be/1zNbXZUjRz4)

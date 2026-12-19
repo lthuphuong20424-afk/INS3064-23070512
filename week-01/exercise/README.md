@@ -37,6 +37,6 @@ TODO: Describe actual problems and fixes, or state that no issues were encounter
 
 ## Demo Video
 
-TODO: Add the viewable YouTube demo URL.
+## Demo Video
 
-[Back to Week 01](../README.md)
+[Watch Homework 01 - Personal Portfolio](https://youtu.be/JT76ZQLOatA)
